@@ -1,0 +1,281 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"); /* carrega a fonte */
+
+a{ /* links */
+    color: #a85808;
+    text-decoration: none;
+}
+
+.base{ /* body */
+    margin: 0;
+    display: flex; /* põe o header, o main e o footer em fila */
+    flex-direction: column; /* um por baixo do outro */
+    min-height: 100vh; /* a página tem no mínimo a altura do ecrã */
+    background-color: #f5f5f5;
+    color: #1f2123;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* ----- ----- ----- ----- ----- ----- */
+
+.div_navegacao{ /* header */
+    position: sticky; /* fica colado ao topo quando se faz scroll */
+    top: 0;
+    z-index: 20; /* fica por cima do resto da página */
+    display: flex; /* põe o logo e o menu lado a lado */
+    align-items: center;
+    justify-content: space-between; /* logo à esquerda e menu à direita */
+    gap: 24px;
+    padding: 16px max(4%, calc((100% - 1100px) / 2)); /* alinha o logo com o conteúdo do main */
+    background-color: #1f2123;
+    background-image: linear-gradient(90deg, #34373b 0%, #1f2123 60%, #17181a 100%);
+    border-bottom: 3px solid #e58a2d;
+}
+
+.pagina{ /* logo (h1) */
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    line-height: 1;
+    color: #ffffff;
+    transition: color 0.2s ease-out; /* a cor muda devagar */
+}
+
+a:hover .pagina{ /* logo quando passas o rato por cima */
+    color: #e58a2d;
+}
+
+.lista_navegacao{ /* ul do menu */
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex; /* itens do menu lado a lado */
+    gap: 28px;
+    font-size: 15px;
+    font-weight: 500;
+    white-space: nowrap; /* o texto não parte em duas linhas */
+}
+
+.elementos_navegacao{ /* cada item (li) do menu */
+    padding: 6px 0;
+    border-bottom: 2px solid transparent; /* guarda o espaço do sublinhado para o menu não mexer */
+    transition: border-color 0.2s ease-out; 
+}
+
+.elementos_navegacao a{ /* link de cada item do menu */
+    color: #d5d8dc;
+    transition: color 0.2s ease-out;
+}
+
+.elementos_navegacao:hover{ /* item do menu quando passas o rato por cima */
+    border-bottom-color: #e58a2d;
+}
+
+.elementos_navegacao:hover a{ /* link do item quando passas o rato por cima */
+    color: #ffffff;
+}
+
+.elementos_navegacao a[aria-current="page"]{ /* link da página onde estás */
+    color: #e58a2d;
+    font-weight: 600;
+}
+
+/* ----- ----- ----- ----- ----- ----- */
+
+main{ /* conteúdo da página */
+    flex: 1; /* ocupa o espaço que sobra e empurra o rodapé para baixo */
+    width: min(1100px, 92%); /* no máximo 1100px, ou 92% do ecrã se for mais pequeno */
+    margin: 0 auto; /* centra o main */
+    padding-bottom: 72px;
+}
+
+main > *{ /* tudo o que está dentro do main */
+    margin: 48px 0 0; /* 48px em cima, para tudo começar à mesma altura */
+}
+
+main h2{ /* títulos de secção */
+    margin: 0;
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 1.25;
+    color: #1f2123;
+}
+
+main h3{ /* subtítulos */
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.3;
+    color: #1f2123;
+}
+
+main p{ /* parágrafos */
+    margin: 0;
+    color: #43474d;
+}
+
+.sobre{ /* secção do main (título + conteúdo) */
+    display: grid; /* organiza o conteúdo em colunas */
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); /* tantas colunas de 300px quantas couberem */
+    gap: 20px;
+}
+
+.sobre > *{ /* tudo o que está dentro da secção */
+    grid-column: 1 / -1; /* ocupa a largura toda */
+    margin: 0;
+}
+
+.sobre > article{ /* cartões de notícia dentro da secção */
+    grid-column: auto; /* ocupa só uma coluna, por isso ficam lado a lado */
+}
+
+/* ----- ----- ----- ----- ----- ----- */
+
+.tema_principal{ /* cartão principal do index */
+    border-radius: 28px;
+    overflow: hidden; /* a imagem acompanha os cantos arredondados */
+    background-color: #1f2123;
+}
+
+.tema_principal figure{ /* figure dentro do cartão */
+    position: relative; /* o texto por cima da imagem fica posicionado em relação a esta figure */
+    margin: 0;
+}
+
+.imagem_principal_index{ /* img do cartão principal */
+    display: block; /* tira o espaço vazio por baixo da imagem */
+    width: 100%;
+    height: 440px;
+    object-fit: cover; /* a imagem preenche o espaço sem ficar deformada */
+}
+
+.descricao_principal_index{ /* figcaption (texto por cima da imagem) */
+    position: absolute; /* fica por cima da imagem */
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column; /* a frase e o título ficam um por baixo do outro */
+    align-items: flex-start;
+    gap: 4px;
+    padding: 96px 40px 36px;
+}
+
+.descricao_principal_index strong{ /* frase da recomendação do clima */
+    font-weight: 500;
+    color: #e58a2d;
+}
+
+.titulo_principal_index{ /* p com o filme recomendado */
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.15;
+    color: #ffffff;
+}
+
+.download1 table{ /* tabela dos downloads */
+    border-spacing: 0; /* tira o espaço entre as células */
+}
+
+.download1 td{ /* células da tabela */
+    padding: 4px 0;
+}
+
+.download1 a{ /* links dos downloads */
+    font-weight: 500;
+}
+
+/* ----- ----- ----- ----- ----- ----- */
+
+.rodape{ /* footer */
+    padding: 36px max(4%, calc((100% - 1100px) / 2)); /* alinha com o header e o conteúdo do main */
+    background-color: #1f2123;
+    background-image: linear-gradient(90deg, #34373b 0%, #1f2123 60%, #17181a 100%); /* o mesmo fade do header */
+    border-top: 3px solid #e58a2d;
+    color: #c4c8ce;
+    font-size: 14px;
+}
+
+.rodape p{ /* linhas do rodapé */
+    margin: 6px 0;
+}
+
+.rodape a{ /* links do rodapé */
+    color: #e8eaed;
+}
+
+.rodape a:hover{ /* links do rodapé quando passas o rato por cima */
+    color: #e58a2d;
+}
+
+/* ----- ----- ----- ----- ----- ----- */
+
+.contactos{ /* cartão da página Contactos */
+    padding: 28px;
+    background-color: #ffffff;
+    border: 1px solid #e3e3e3;
+    border-radius: 20px;
+}
+
+.contactos h3{ /* subtítulos dos contactos */
+    margin: 28px 0 8px;
+}
+
+.contactos h3:first-child{ /* primeiro subtítulo */
+    margin-top: 0;
+}
+
+.mails{ /* emails e telefones */
+    margin: 4px 0;
+}
+
+.mail_2{ /* parágrafo final com os links "aqui" */
+    margin: 28px 0 0;
+}
+
+.contactos a{ /* links dentro dos contactos */
+    text-decoration: underline;
+    text-underline-offset: 3px; /* afasta o sublinhado do texto */
+}
+
+/* ----- ----- ----- ----- ----- ----- */
+
+article{ /* cartão de notícia */
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #e3e3e3;
+    border-radius: 20px;
+}
+
+article h3{ /* título do cartão */
+    margin-bottom: 8px;
+}
+
+.artigos{ /* figure dentro do cartão */
+    margin: 0;
+}
+
+.tit_not{ /* título da notícia */
+    margin: 5px;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.3;
+    color: #1f2123;
+}
+
+.imagem{ /* img da notícia */
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.caption{ /* figcaption */
+    margin: 14px 0 0;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.3;
+}
