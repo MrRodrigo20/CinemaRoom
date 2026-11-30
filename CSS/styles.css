@@ -265,6 +265,15 @@ article h3{ /* título do cartão */
     color: #1f2123;
 }
 
+.tit_cat{ /*título dos filmes do catálogo*/
+    margin: 5px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.3;
+    color: #1f2123;
+}
+
 .imagem{ /* img da notícia */
     display: block;
     width: 100%;
@@ -275,6 +284,14 @@ article h3{ /* título do cartão */
 
 .caption{ /* figcaption */
     margin: 14px 0 0;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.caption_cat{ /* figcaption do catálogo*/
+    margin: 14px 0 0;
+    text-align: center;
     font-size: 18px;
     font-weight: 600;
     line-height: 1.3;
