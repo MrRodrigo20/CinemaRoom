@@ -257,6 +257,11 @@ article h3{ /* título do cartão */
     margin: 0;
 }
 
+.artigos :hover {
+    color: #e58a2d;
+    transition: color 0.2s ease-out;
+}
+
 .tit_not{ /* título da notícia */
     margin: 5px;
     font-size: 18px;
