@@ -131,6 +131,12 @@ main p{ /* parágrafos */
     grid-column: auto; /* ocupa só uma coluna, por isso ficam lado a lado */
 }
 
+.sobre_nov { /* secção do main (título + conteúdo) */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
 /* ----- ----- ----- ----- ----- ----- */
 
 .tema_principal{ /* cartão principal do index */
