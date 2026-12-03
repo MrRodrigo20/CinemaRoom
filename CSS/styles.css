@@ -296,3 +296,18 @@ article h3{ /* título do cartão */
     font-weight: 600;
     line-height: 1.3;
 }
+
+.logo {
+  display: flex;
+  align-items: center;   /* alinha a imagem e o texto na vertical */
+  gap: 5px;             /* espaço entre a imagem e o texto */
+  text-decoration: none;
+  color: white;
+  font-weight: 700;
+  font-size: 2rem;
+}
+
+.logo img {
+  height: 50px;          /* ajusta ao tamanho que preferires */
+  width: auto;
+}
