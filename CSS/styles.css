@@ -322,3 +322,159 @@ article h3{ /* título do cartão */
   height: 50px;          /* ajusta ao tamanho que preferires */
   width: auto;
 }
+
+/* ----- ----- ----- ----- ----- ----- */
+
+/* ----- até 900px ----- */
+@media (max-width: 900px){
+
+    .div_navegacao{ /* header em coluna: logo em cima, menu por baixo */
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 12px 4%;
+    }
+
+    .menu_navegacao{ /* o menu ocupa a largura toda */
+        width: 100%;
+    }
+
+    .lista_navegacao{ /* se não couber, o menu desliza para o lado */
+        gap: 22px;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch; /* scroll suave no iPhone */
+        scrollbar-width: none; /* esconde a barra de scroll (Firefox) */
+    }
+
+    .lista_navegacao::-webkit-scrollbar{ /* esconde a barra de scroll (Chrome/Safari) */
+        display: none;
+    }
+
+    main > *{ /* menos espaço entre secções */
+        margin-top: 36px;
+    }
+
+    .imagem_principal_index{
+        height: 340px;
+    }
+
+    .titulo_principal_index{
+        font-size: 32px;
+    }
+
+    main h2{
+        font-size: 24px;
+    }
+}
+
+/* ----- até 600px ----- */
+@media (max-width: 600px){
+
+    .base{
+        font-size: 15px;
+    }
+
+    .logo img{ /* logo mais pequeno */
+        height: 38px;
+    }
+
+    .pagina{
+        font-size: 20px;
+    }
+
+    .elementos_navegacao{ /* área de toque maior */
+        padding: 10px 0;
+    }
+
+    .lista_navegacao{
+        gap: 18px;
+        font-size: 14px;
+    }
+
+    main{
+        width: 92%;
+        padding-bottom: 48px;
+    }
+
+    main > *{
+        margin-top: 28px;
+    }
+
+    /* cartão principal do index */
+    .tema_principal{
+        border-radius: 20px;
+    }
+
+    .imagem_principal_index{
+        height: 260px;
+    }
+
+    .descricao_principal_index{ /* texto mais junto e com fundo escuro para se ler bem */
+        padding: 56px 20px 20px;
+        background-image: linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0));
+    }
+
+    .titulo_principal_index{
+        font-size: 26px;
+    }
+
+    main h2{
+        font-size: 22px;
+    }
+
+    /* grelha: evita ultrapassar o ecrã em telemóveis muito pequenos */
+    .sobre{
+        grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+        gap: 16px;
+    }
+
+    .sobre_nov{
+        gap: 16px;
+    }
+
+    /* cartões */
+    article{
+        padding: 16px;
+        border-radius: 16px;
+    }
+
+    .imagem{
+        height: 170px;
+    }
+
+    .contactos{
+        padding: 20px;
+        border-radius: 16px;
+    }
+
+    .download1 td{ /* links dos downloads mais fáceis de tocar */
+        padding: 8px 0;
+    }
+
+    /* rodapé */
+    .rodape{
+        padding: 28px 4%;
+        font-size: 13px;
+        text-align: center;
+    }
+}
+
+/* ----- até 380px ----- */
+@media (max-width: 380px){
+
+    .pagina{
+        font-size: 18px;
+    }
+
+    .imagem_principal_index{
+        height: 220px;
+    }
+
+    .titulo_principal_index{
+        font-size: 22px;
+    }
+
+    .descricao_principal_index{
+        padding: 48px 16px 16px;
+    }
+}
